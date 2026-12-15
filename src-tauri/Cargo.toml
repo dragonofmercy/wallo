@@ -32,6 +32,8 @@ tauri-plugin-updater = "2.12.0"
 # Image decode/resize is 10-50x slower unoptimized: optimize even in dev builds.
 [profile.dev]
 opt-level = 1
+debug = "line-tables-only"
 
 [profile.dev.package."*"]
 opt-level = 3
+debug = false
