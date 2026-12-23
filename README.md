@@ -53,14 +53,16 @@ Your original images are never modified.
 
 ## Building from source
 
-Requires [Rust](https://rustup.rs), [Node.js](https://nodejs.org) and the Tauri CLI (`cargo install tauri-cli`).
+Requires [Rust](https://rustup.rs) and [Node.js](https://nodejs.org).
 
 ```
 npm ci
-cargo tauri build --config '{\"bundle\":{\"createUpdaterArtifacts\":false}}'
+npm run tauri build -- --no-sign
 ```
 
-The MSI and NSIS installers are written to `src-tauri\target\release\bundle\`. The `--config` option skips the signed update files, which need the maintainer's key.
+The MSI and NSIS installers are written to `src-tauri\target\release\bundle\`. The `--no-sign` option skips signing the update files, which needs the maintainer's private key.
+
+For development: `npm ci`, then `npm run tauri dev`.
 
 ## AI disclaimer
 
