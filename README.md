@@ -1,13 +1,20 @@
-# Wallo
+<p align="center">
+  <img src="src-tauri/icons/128x128@2x.png" alt="Wallo" width="96" height="96">
+</p>
 
-[![Latest release](https://badgen.net/github/release/dragonofmercy/wallo/stable?icon=github)](https://github.com/dragonofmercy/wallo/releases/latest)
-[![Downloads](https://badgen.net/github/assets-dl/dragonofmercy/wallo?icon=github)](https://github.com/dragonofmercy/wallo/releases)
-[![License](https://badgen.net/github/license/dragonofmercy/wallo)](LICENSE)
-[![Tauri](https://img.shields.io/badge/Tauri-2-24C8DB?logo=tauri&logoColor=white)](https://tauri.app/)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D6?logo=windows&logoColor=white)](https://www.microsoft.com/windows)
-[![Donate](https://img.shields.io/badge/Donate-Ko--fi-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/dragonofmercy)
+<h1 align="center">Wallo</h1>
 
-A lightweight wallpaper manager for Windows 10 and 11 with multiple monitors.
+<p align="center">A lightweight wallpaper manager for Windows 10 and 11 with multiple monitors.</p>
+
+<p align="center">
+  <a href="https://github.com/dragonofmercy/wallo/releases/latest"><img src="https://img.shields.io/github/v/release/dragonofmercy/wallo?color=2563eb&label=version" alt="Version"></a>
+  <a href="https://github.com/dragonofmercy/wallo/releases"><img src="https://img.shields.io/github/downloads/dragonofmercy/wallo/total?color=f59e0b&label=downloads" alt="Downloads"></a>
+  <a href="https://www.microsoft.com/windows"><img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D7" alt="Windows 10 and 11, x64"></a>
+  <a href="https://tauri.app/"><img src="https://img.shields.io/badge/Tauri-2-24C8DB?logo=tauri&logoColor=white" alt="Tauri 2"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a" alt="License: MIT"></a>
+  <a href="https://github.com/dragonofmercy/wallo/stargazers"><img src="https://img.shields.io/github/stars/dragonofmercy/wallo?style=flat&color=eab308" alt="Stars"></a>
+  <a href="https://ko-fi.com/dragonofmercy"><img src="https://img.shields.io/badge/Donate-Ko--fi-ff5e5b?logo=kofi&logoColor=white" alt="Donate on Ko-fi"></a>
+</p>
 
 ![Wallo](.github/screenshot.webp)
 
