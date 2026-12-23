@@ -56,16 +56,11 @@ Your original images are never modified.
 Requires [Rust](https://rustup.rs), [Node.js](https://nodejs.org) and the Tauri CLI (`cargo install tauri-cli`).
 
 ```
-.\build.ps1
-```
-
-It installs the npm dependencies if needed, then runs `cargo tauri build`. The MSI and NSIS installers are written to `src-tauri\target\release\bundle\`.
-
-`build.ps1` signs the update files with the maintainer's key (`..\keys\updater.key`, not in the repo). Without it, build unsigned:
-
-```
+npm ci
 cargo tauri build --config '{\"bundle\":{\"createUpdaterArtifacts\":false}}'
 ```
+
+The MSI and NSIS installers are written to `src-tauri\target\release\bundle\`. The `--config` option skips the signed update files, which need the maintainer's key.
 
 ## AI disclaimer
 
